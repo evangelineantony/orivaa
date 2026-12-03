@@ -1,0 +1,92 @@
+.perception-visual {
+  position: absolute;
+  right: clamp(-200px, -10.5vw, -90px);
+  top: 50%;
+  transform: translateY(-50%);
+  width: clamp(380px, 34vw, 620px);
+  height: clamp(380px, 34vw, 620px);
+  pointer-events: none;
+  opacity: 0.78;
+}
+
+.perception-visual__svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+.perception-visual__axis {
+  stroke: rgba(201, 206, 203, 0.08);
+}
+
+.perception-visual__axis-diagonal {
+  stroke: rgba(201, 206, 203, 0.045);
+}
+
+.perception-visual__ring {
+  stroke: rgba(201, 206, 203, 0.14);
+}
+
+.perception-visual__ring-faint {
+  stroke: rgba(201, 206, 203, 0.1);
+}
+
+.perception-visual__ring-accent-soft {
+  stroke: rgba(168, 217, 54, 0.28);
+}
+
+.perception-visual__arc-accent {
+  stroke: var(--vanta-venom);
+  opacity: 0.85;
+}
+
+.perception-visual__arc-accent-muted {
+  stroke: var(--vanta-venom);
+  opacity: 0.42;
+}
+
+.perception-visual__tick {
+  stroke: rgba(201, 206, 203, 0.35);
+}
+
+.perception-visual__tick-accent {
+  stroke: var(--vanta-venom);
+  opacity: 0.85;
+}
+
+.perception-visual__node {
+  fill: rgba(201, 206, 203, 0.38);
+}
+
+.perception-visual__node-accent {
+  fill: var(--vanta-venom);
+}
+
+.perception-visual__reticle-ring {
+  stroke: rgba(168, 217, 54, 0.6);
+}
+
+.perception-visual__sweep {
+  transform-box: view-box;
+  transform-origin: 320px 320px;
+  animation: vanta-radar-sweep 20s linear infinite;
+}
+
+.perception-visual__sweep-arm {
+  stroke: rgba(168, 217, 54, 0.34);
+}
+
+@keyframes vanta-radar-sweep {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .perception-visual__sweep {
+    animation: none;
+  }
+}

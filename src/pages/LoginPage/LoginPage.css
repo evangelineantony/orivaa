@@ -1,0 +1,130 @@
+.login-page {
+  display: grid;
+  grid-template-columns: 58fr 42fr;
+  width: 100%;
+  height: 100dvh;
+  min-height: 680px;
+  overflow: hidden;
+  background-color: var(--vanta-black);
+}
+
+/* LEFT SECTION – Branding (Volcanic Black 60%) */
+.login-page__brand-panel {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: clamp(40px, 4.8vh, 72px) clamp(44px, 4.4vw, 88px);
+  background-color: var(--vanta-black);
+  color: var(--vanta-ink-on-dark);
+  overflow: hidden;
+}
+
+.login-page__brand-top {
+  position: relative;
+  z-index: 2;
+}
+
+.login-page__brand-center {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(18px, 2.2vh, 28px);
+  max-width: clamp(480px, 40vw, 720px);
+}
+
+.login-page__accent-rule {
+  width: clamp(44px, 3.2vw, 64px);
+  height: 4px;
+  border-radius: 2px;
+  background-color: var(--vanta-venom);
+}
+
+.login-page__headline {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  font-size: clamp(42px, 4.15vw, 80px);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  color: var(--vanta-white);
+}
+
+.login-page__headline-line {
+  display: block;
+}
+
+.login-page__headline-line--accent {
+  color: var(--vanta-pewter);
+}
+
+.login-page__description {
+  margin: 0;
+  max-width: 38ch;
+  font-size: clamp(17px, 1.3vw, 25px);
+  font-weight: 400;
+  line-height: 1.55;
+  color: var(--vanta-ink-on-dark-muted);
+}
+
+.login-page__brand-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: clamp(12px, 1vw, 18px);
+  font-size: clamp(13px, 0.88vw, 17px);
+  font-weight: 600;
+  letter-spacing: 0.22em;
+  color: var(--vanta-pewter);
+}
+
+.login-page__footer-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 999px;
+  background-color: var(--vanta-venom);
+}
+
+/* RIGHT SECTION – Login Panel (Pewter Mist 30%) */
+.login-page__form-panel {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: clamp(32px, 4.2vh, 64px) clamp(36px, 4vw, 80px);
+  background-color: var(--vanta-pewter);
+  color: var(--vanta-ink-on-light);
+  border-left: 1px solid rgba(17, 19, 21, 0.16);
+  overflow-y: auto;
+}
+
+/* Graceful adaptation for shorter viewports or narrower screens */
+@media (max-height: 679px) {
+  .login-page {
+    height: auto;
+    min-height: 100dvh;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 1024px) {
+  .login-page {
+    grid-template-columns: 1fr;
+    height: auto;
+    min-height: 100dvh;
+    overflow-y: auto;
+  }
+
+  .login-page__brand-panel {
+    gap: 36px;
+    padding: 36px 32px;
+  }
+
+  .login-page__form-panel {
+    padding: 40px 32px;
+    border-left: 0;
+    border-top: 1px solid rgba(17, 19, 21, 0.16);
+  }
+}
